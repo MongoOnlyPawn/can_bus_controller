@@ -1,7 +1,7 @@
 include(CheckCXXCompilerFlag)
 
 macro(
-  myproject_enable_hardening
+  can_bus_controller_enable_hardening
   target
   global
   ubsan_minimal_runtime)

@@ -1,4 +1,4 @@
-#include <myproject/sample_library.hpp>
+#include <can_bus_controller/sample_library.hpp>
 
 int factorial(int input) noexcept
 {
